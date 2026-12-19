@@ -227,7 +227,7 @@ async function mulai(): Promise<void> {
     if (sim.mode === 'cinta' && Math.random() < d * 5) efek.sebar(sim.x + 0.3, 2.6, [0xf0338a, 0xff9cc8], 1, { v: 0.6, naik: 2, berat: 0.5, s: 1.3 });
     if (pestaT > 0) { pestaT -= d; if (Math.random() < d * 34) efek.sebar(P.x + (Math.random() - 0.5) * P.half * 1.6, P.atas - 0.8, WARNA.pesta, 3, { v: 1.5, naik: 0, berat: 1.8, umur: 2.4, s: 1.3, z: 0.5 }); }
     efek.gerak(d);
-    const ly = logoY.ke(layar === 'judul' ? 0 : 1, dt), ls = P.potret ? Math.min(1, (P.half * 2) / 5.75) * 0.98 : Math.min(1.25, P.half / 6);
+    const ly = logoY.ke(layar === 'judul' ? 0 : 1, dt), ls = P.potret ? Math.min(1, (P.half * 2) / 5.75) * 0.98 : Math.min(1.25, P.half / 7.6); // jangan sampai tertutup tirai di layar 4:3
     logo.visible = ly < 0.97; logo.position.set(P.x - (P.potret ? 0 : P.half * 0.42), P.atas + P.geserY - (P.potret ? 1.2 : 1.75) + ly * 6, 1.05); logo.scale.setScalar(ls * 0.93); logo.rotation.z = Math.sin(waktuNyata * 1.1) * 0.018; logo.rotation.y = Math.sin(waktuNyata * 0.8) * 0.06;
     surya.position.set(P.x + P.half * (P.potret ? 0.62 : 0.95), P.atas - (layar === 'judul' ? 5.4 : 2.4), -7.6); surya.rotation.z = Math.sin(waktuNyata * 0.7) * 0.09; surya.scale.setScalar(1.15); surya.visible = P.surya;
     if (layar === 'main') {
