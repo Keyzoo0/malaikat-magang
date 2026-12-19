@@ -1,0 +1,34 @@
+{
+  "name": "malaikat-magang",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 8091 --strictPort",
+    "art": "node tools/art.mjs",
+    "check": "tsc --noEmit",
+    "test": "node --import ./tests/hooks.mjs --test tests/sim.test.ts",
+    "build": "tsc --noEmit && vite build",
+    "ikon": "node tools/ikon.mjs",
+    "cek:layar": "node tools/layar.mjs hasil 360x780",
+    "cek:sentuh": "node tools/sentuh.mjs hasil 2 4",
+    "cek:suara": "node tools/suara.mjs",
+    "deploy": "npm run build && eas deploy --prod --export-dir dist"
+  },
+  "dependencies": {
+    "@fontsource/chango": "^5.3.1",
+    "@fontsource/mali": "^5.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "optionalDependencies": {
+    "@typescript/typescript-win32-x64": "^7.1.2"
+  },
+  "author": "Zainul - Engineer PT. Elmecon Multikencana",
+  "description": "Game web panggung boneka kertas: malaikat magang mengantar Suci ke wawancara kerja."
+}

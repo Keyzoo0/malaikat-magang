@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.claude/
+.expo/
+*.local
+hasil/

@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Malaikat Magang",
+    "slug": "malaikat-magang",
+    "owner": "keyzo",
+    "version": "1.0.0",
+    "platforms": [
+      "web"
+    ],
+    "web": {
+      "output": "single",
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4aebf71d-1c04-4ff1-bc98-39cd43074a46"
+      }
+    }
+  }
+}
